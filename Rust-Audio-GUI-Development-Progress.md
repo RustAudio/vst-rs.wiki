@@ -40,3 +40,41 @@ Your daw is likely trying to access a nil pointer.  Check that you have no print
 ### The daw/plugin crashes when the window is opened or closed.
 Check all of the handles you are utilising and make sure they are not creating or attaching objects to windows that are not yours or don't exist. When closing, make sure you destroy all objects first, then allow the daw to destroy the window. This is probably the most common reason for plugins crashing.
 
+## The options for GUI development.
+There are currently several options we are considering for libraries. The main camps are:
+
+### Using an embedded browser library.
+This approach is probably the most controversial, given that current attempts at browser embedded frameworks like electron are clunky at best but also ubiquitous and fast to develop. This approach seems heavy handed for plugin development if done incorrectly.
+
+Pros:
+- Rapid development (just create HTML and CSS) and no re-skilling involved.
+- Creating the plugin system is not too difficult, mainly interfacing with a built-in library.
+- Hundreds of man hours of high level UI work is available for free. Things which are easily taken for granted such as:
+	- file support
+		- fonts
+		- images (vectors, png/jpg/gif/etc)
+	- fancy drawing types
+		- vector shapes with canvas or svg
+		- drop shadows
+		- curves
+		- gradients
+	- animations
+	- advanced type/font handling
+	- positioning and layout system all taken care of (harder and more opinionated than it sounds)
+	- scripting for free
+	- event callbacks
+	- performance optimisations
+		- culling
+		- drawing management
+	- DOM
+
+Cons:
+- Every environment has different available libraries (MacOS has Webkit, windows has HTMLView, etc)
+- Increases the size of the plugin
+- Increases the memory use of the plugin
+- A good second delay between loading the library and seeing anything on the window.
+
+The current browser framework possibilities are:
+
+#### Webkit
+This is probably the most obvious. It is open source, and included with MacOS. However, compiling and distributing for Windows and Linux is a pain.
