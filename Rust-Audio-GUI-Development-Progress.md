@@ -1,4 +1,4 @@
-The goal of this project is to deliver several libraries which cater to GUI development within audio plugins (VST, AU, LV2, etc) within rust. Currently there are solutions outside the rust ecosystem, but they are subject to heavy license agreements, often cumbersome to develop with, and often force the developer into language and environment choices they may not have otherwise chosen.
+The goal of this project is to deliver several libraries which cater to GUI development within audio plugins (VST, AU, LV2, etc) within Rust. Currently there are solutions outside the Rust ecosystem, but they are subject to heavy license agreements, often cumbersome to develop with, and often force the developer into language and environment choices they may not have otherwise chosen.
 
 There are various approaches and they all have pros and cons. The aim of this document is to summarise them and bring newcomers up to speed with the state of development to encourage them to contribute.
 
