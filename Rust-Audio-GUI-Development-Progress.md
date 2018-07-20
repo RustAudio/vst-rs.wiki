@@ -62,4 +62,11 @@ Cons:
 The current browser framework possibilities are:
 
 #### Webkit
-This is probably the most obvious. It is open source, and included with MacOS. However, compiling and distributing for Windows and Linux is difficult.
+This is probably the most ubiquitous choice. It is open source, and included with MacOS. However, compiling and distributing for Windows and Linux is difficult.
+
+#### Edge
+
+
+## Resources
+
+[DPlug - D-based libraries for various audio plugin types](https://github.com/AuburnSounds/Dplug)
