@@ -17,7 +17,7 @@ Most GUI-related crashes with rust-vst occur because of unsafe operations on poi
 ### Debugging
 If you wish to debug within a DAW, you can't write to stdout, so `println!` is out. You'll need to set up a logging system like simplelogger and write to a text file you can monitor.
 
-Another option is to use mrswatson and run the plugin on the cli. Then you can use `println!`, but be sure to remove it later when you want to test in a real daw. We are developing a testing tool in Rust at [GitHub - rust-dsp/cli-vst-host: A work in progress command line VST host written in rust.](https://github.com/rust-dsp/cli-vst-host)
+Another option is to use mrswatson and run the plugin on the cli. Then you can use `println!`, but be sure to remove it later when you want to test in a real daw. We are developing a testing tool in Rust at [rust-dsp/cli-vst-host](/rust-dsp/cli-vst-host)
 
 ### The DAW/plugin crashes when the plugin loads.
 The DAW is likely trying to access a nil pointer.  Check that you have no `println!` macros in your plugin as this can also cause a crash in some DAWs.
