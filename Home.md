@@ -2,4 +2,5 @@ Things are a little quiet around here.  Until stuff picks up, check out [this po
 
 ## Pages
 - [Plugin Standards](Plugin-Standards)
+ - [AudioUnit](AudioUnit)
 - [GUI Development](Rust-Audio-GUI-Development-Progress)
