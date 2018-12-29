@@ -4,3 +4,5 @@
 - Project Goals and Progress
   - [GUI Development Progress](Rust-Audio-GUI-Development-Progress)
 - [Resources](Resources)
+- Tutorials
+  - [Getting Started<sup>[planned]</sup>](Getting-Started)
