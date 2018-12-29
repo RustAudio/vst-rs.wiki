@@ -1,6 +1,8 @@
-Things are a little quiet around here.  Until stuff picks up, check out [this post](http://vaporsoft.net/creating-an-audio-plugin-with-rust-vst/) on getting started with rust-vst.
-
-## Pages
+## Contents
 - [Plugin Standards](Plugin-Standards)
- - [AudioUnit](AudioUnit)
+- [AudioUnit](AudioUnit)
 - [GUI Development](Rust-Audio-GUI-Development-Progress)
+
+## Useful Links
+- [VST Crate Official Documentation](https://rust-dsp.github.io/rust-vst/vst/index.html)
+- [Vaporsoft: Creating an audio plugin with rust](http://vaporsoft.net/creating-an-audio-plugin-with-rust-vst/)
