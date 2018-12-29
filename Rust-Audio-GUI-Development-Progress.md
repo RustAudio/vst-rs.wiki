@@ -11,6 +11,13 @@ On MacOS, this is an [NSView](https://developer.apple.com/documentation/appkit/n
 
 This gets messy very quickly. It would have been much wiser to have the plugin control its own window, and there are possibly reasons for this choice, but it creates confusing problems quickly. MacOS has a very different windowing and eventing system to Windows and has different rules. Also DAWs have historically presented the window slightly differently.
 
+## Events and Threads
+All of the popular plugin standards today expect the host DAW to have complete control over the application, including its threads. Generally, a DAW will have a thread (or multiple) reserved for each running plugin and send calls over FFI when an event is ready to be dealt with (such as a window closing or an audio buffer ready to be processed), but it will expect that function to give back control to the host DAW.
+
+This causes a large conflict for almost all plugin libraries as they expect you to have your own runloop and event processing thread which is locked by your application and never returned. This includes major rust libraries such as conrod, imgui, winit, etc. This makes them mostly unusable for plugin development and is a key reason (alongside lack of child window support) for the creation of [rtb-rs](https://github.com/rust-dsp/rtb-rs).
+
+The rust-dsp group have attempted to create a fork of winit that supports some of these features, but the rapidly changing winit library underneath alongside platform complexities warranted exploring a unique solution.
+
 ## Troubleshooting when developing plugin UIs.
 Most GUI-related crashes with rust-vst occur because of unsafe operations on pointers that are actually nil pointers. For example, MacOS has an ARC memory model, which Rust does not control. That means, when you destroy an object that holds a nil pointer, it becomes orphaned data.
 
