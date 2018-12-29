@@ -1,6 +1,5 @@
 - [Home](./)
-- Plugin Information
-  - [Standards](Plugin-Standards)
+- [Plugin Information](Plugin-Standards)
   - [AudioUnit](AudioUnit)
 - Project Goals and Progress
   - [GUI Development Progress](Rust-Audio-GUI-Development-Progress)
