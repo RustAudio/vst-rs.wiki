@@ -9,7 +9,7 @@ On Windows, this is a [HWND](https://vvvv.org/documentation/hwnd-(windows)).
 
 On MacOS, this is an [NSView](https://developer.apple.com/documentation/appkit/nsview?changes=_9) that has a direct (attached to an) NSWindow parent.
 
-This gets messy very quickly. It would have been much wiser to have the plugin control its own window, and there are possibly reasons for this choice, but it creates confusing problems quickly. MacOS has a very different windowing and eventing system to Windows and has different rules. Also DAWs have historically presented the window slightly differently.
+This method gets messy very quickly. It would have been much wiser to have the plugin control its own window, and there are possibly historical reasons for this choice, but it creates confusing problems quickly. MacOS has a very different windowing and eventing system to Windows and has different rules. Also DAWs have historically presented the window slightly differently.
 
 ## Events and Threads
 All of the popular plugin standards today expect the host DAW to have complete control over the application, including its threads. Generally, a DAW will have a thread (or multiple) reserved for each running plugin and send calls over FFI when an event is ready to be dealt with (such as a window closing or an audio buffer ready to be processed), but it will expect that function to give back control to the host DAW.
