@@ -1,11 +1,15 @@
-# `rust-vst`-specific resources
-- [VST Crate Official Documentation](https://rust-dsp.github.io/rust-vst/vst/index.html)
-- [Vaporsoft: Creating an audio plugin with rust](http://vaporsoft.net/creating-an-audio-plugin-with-rust-vst/)
+## `rust-vst`-specific resources
+ - [VST Crate Official Documentation](https://rust-dsp.github.io/rust-vst/vst/index.html)
+ - [Vaporsoft: Creating an audio plugin with rust](http://vaporsoft.net/creating-an-audio-plugin-with-rust-vst/)
 
-# Useful Data Structures and Algorithms  
-- [Interval Tree](https://en.wikipedia.org/wiki/Interval_tree)
-- [Finger Tree](https://en.wikipedia.org/wiki/Finger_tree)
+## Learn DSP
+ - [MIT OpenCourseWare: 6.003 Signals and Systems 1](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-003-signals-and-systems-fall-2011/)
+ - [MIT OpenCourseWare: 6.007 Signals and Systems 2](https://ocw.mit.edu/resources/res-6-007-signals-and-systems-spring-2011/)
 
-# Resources from other communities
-- [Clojure: Persistent Vector](https://hypirion.com/musings/understanding-persistent-vector-pt-1)
-- [C++: Immutable data structures](https://www.youtube.com/watch?v=ZsryQp0UAC8)
+## Useful Data Structures and Algorithms  
+ - [Interval Tree](https://en.wikipedia.org/wiki/Interval_tree)
+ - [Finger Tree](https://en.wikipedia.org/wiki/Finger_tree)
+
+## Resources from other communities
+ - [Clojure: Persistent Vector](https://hypirion.com/musings/understanding-persistent-vector-pt-1)
+ - [C++: Immutable data structures](https://www.youtube.com/watch?v=ZsryQp0UAC8)
