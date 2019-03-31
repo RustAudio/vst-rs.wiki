@@ -7,10 +7,11 @@
  - [MIT OpenCourseWare: 6.003 Signals and Systems 1](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-003-signals-and-systems-fall-2011/)
  - [MIT OpenCourseWare: 6.007 Signals and Systems 2](https://ocw.mit.edu/resources/res-6-007-signals-and-systems-spring-2011/)
 
-## Useful Data Structures and Algorithms  
+## Bandlimited Synthesis
+ - [Alias-Free Digital Synthesis of Classic Analog Waveforms (whitepaper)](https://ccrma.stanford.edu/~stilti/papers/blit.pdf)
+
+## Data Structures and Algorithms
  - [Interval Tree](https://en.wikipedia.org/wiki/Interval_tree)
  - [Finger Tree](https://en.wikipedia.org/wiki/Finger_tree)
-
-## Resources from other communities
- - [Clojure: Persistent Vector](https://hypirion.com/musings/understanding-persistent-vector-pt-1)
- - [C++: Immutable data structures](https://www.youtube.com/watch?v=ZsryQp0UAC8)
+ - [Persistent Vector](https://hypirion.com/musings/understanding-persistent-vector-pt-1) (Clojure)
+ - [Immutable data structures](https://www.youtube.com/watch?v=ZsryQp0UAC8) (C++)
