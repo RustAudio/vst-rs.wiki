@@ -1,9 +1,8 @@
-# Useful Links
+# `rust-vst`-specific resources
 - [VST Crate Official Documentation](https://rust-dsp.github.io/rust-vst/vst/index.html)
 - [Vaporsoft: Creating an audio plugin with rust](http://vaporsoft.net/creating-an-audio-plugin-with-rust-vst/)
 
-
-# Usefull Data Structures and Algorithms  
+# Useful Data Structures and Algorithms  
 - [Interval Tree](https://en.wikipedia.org/wiki/Interval_tree)
 - [Finger Tree](https://en.wikipedia.org/wiki/Finger_tree)
 
