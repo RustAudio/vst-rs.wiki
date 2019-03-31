@@ -3,6 +3,7 @@
  - [Vaporsoft: Creating an audio plugin with rust](http://vaporsoft.net/creating-an-audio-plugin-with-rust-vst/)
 
 ## Learn DSP
+ - [The Scientist and Engineer's Guide to Digital Signal Processing](http://www.dspguide.com/)
  - [MIT OpenCourseWare: 6.003 Signals and Systems 1](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-003-signals-and-systems-fall-2011/)
  - [MIT OpenCourseWare: 6.007 Signals and Systems 2](https://ocw.mit.edu/resources/res-6-007-signals-and-systems-spring-2011/)
 
