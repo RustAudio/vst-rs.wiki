@@ -15,3 +15,6 @@
  - [Finger Tree](https://en.wikipedia.org/wiki/Finger_tree)
  - [Persistent Vector](https://hypirion.com/musings/understanding-persistent-vector-pt-1) (Clojure)
  - [Immutable data structures](https://www.youtube.com/watch?v=ZsryQp0UAC8) (C++)
+
+## Misc.
+ - [Xiph.org digital show-and-tell: Exploring sample rate and bit depth](https://xiph.org/video/vid2.shtml)
