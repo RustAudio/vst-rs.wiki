@@ -9,6 +9,7 @@
 
 ## Bandlimited Synthesis
  - [Alias-Free Digital Synthesis of Classic Analog Waveforms (whitepaper)](https://ccrma.stanford.edu/~stilti/papers/blit.pdf)
+ - [Stefan Stenzel - The amazing usefulness of band limited impulse trains](https://www.youtube.com/watch?v=lpM4Tawq-XU)
 
 ## Data Structures and Algorithms
  - [Interval Tree](https://en.wikipedia.org/wiki/Interval_tree)
