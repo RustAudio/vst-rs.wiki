@@ -2,10 +2,15 @@
  - [VST Crate Official Documentation](https://rust-dsp.github.io/rust-vst/vst/index.html)
  - [Vaporsoft: Creating an audio plugin with rust](http://vaporsoft.net/creating-an-audio-plugin-with-rust-vst/)
 
+## Plugin Information
+ - [Fabian Renn Giles - Under the hood of VST2, VST3, AU, AUv3 and AAX](https://www.youtube.com/watch?v=swVqdbhfkkE)
+
+
 ## Learn DSP
  - [The Scientist and Engineer's Guide to Digital Signal Processing](http://www.dspguide.com/)
  - [MIT OpenCourseWare: 6.003 Signals and Systems 1](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-003-signals-and-systems-fall-2011/)
  - [MIT OpenCourseWare: 6.007 Signals and Systems 2](https://ocw.mit.edu/resources/res-6-007-signals-and-systems-spring-2011/)
+ - [Audio doghouse](https://www.objc.io/issues/24-audio/audio-dog-house/)
 
 ## Bandlimited Synthesis
  - [Alias-Free Digital Synthesis of Classic Analog Waveforms (whitepaper)](https://ccrma.stanford.edu/~stilti/papers/blit.pdf)
@@ -14,6 +19,7 @@
 ## Data Structures and Algorithms
  - [Interval Tree](https://en.wikipedia.org/wiki/Interval_tree)
  - [Finger Tree](https://en.wikipedia.org/wiki/Finger_tree)
+ - [Radix Tree](https://en.wikipedia.org/wiki/Radix_tree)
  - [Persistent Vector](https://hypirion.com/musings/understanding-persistent-vector-pt-1) (Clojure)
  - [Immutable data structures](https://www.youtube.com/watch?v=ZsryQp0UAC8) (C++)
 
