@@ -4,7 +4,8 @@
 - Project Goals and Progress
   - GUI
      - [How VST2 GUIs work](VST2-Guis)
-     - [Development Progress](Rust-Audio-GUI-Development-Progress)
+     - [GUI Development Progress](GUI-Development-Progress)
+     - [GUI Development Tips](GUI-Development-Tips)
 - [Resources](Resources)
 - Tutorials
   - [Getting Started<sup>[planned]</sup>](Getting-Started)

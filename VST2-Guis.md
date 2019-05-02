@@ -12,7 +12,7 @@ Your job, as a VST2 GUI developer, is to "connect" your GUI to this parent windo
 
 This method gets messy very quickly. It would have been much wiser to have the plugin control its own window, and there are possibly historical reasons for this choice, but it creates confusing problems quickly. MacOS has a very different windowing and eventing system to Windows and has different rules. Also DAWs have historically presented the window slightly differently.
 
-##### Misc. Notes
+#### Misc. Notes
 
  - The size of the editor window that the DAW creates for you is determined based on your `Editor::size()` function.
  - `Editor::position()` is usually ignored; most plugins usually just return `(0, 0)`.
