@@ -2,15 +2,6 @@ The goal of this project is to deliver several libraries which cater to GUI deve
 
 There are various approaches and they all have pros and cons. The aim of this document is to summarise them and bring newcomers up to speed with the state of development to encourage them to contribute.
 
-## How the DAW gives you a window within your plugin.
-The DAW (host) handles creation, opening, and managing the window and merely passes a window handle to the plugin for the plugin to access it. The type of the window handle differs on all platforms, but, over the FFI call, it is encoded as a standard C void pointer. [void pointer in C - GeeksforGeeks](https://www.geeksforgeeks.org/void-pointer-c/)
-
-On Windows, this is a [HWND](https://vvvv.org/documentation/hwnd-(windows)).
-
-On MacOS, this is an [NSView](https://developer.apple.com/documentation/appkit/nsview?changes=_9) that has a direct (attached to an) NSWindow parent.
-
-This method gets messy very quickly. It would have been much wiser to have the plugin control its own window, and there are possibly historical reasons for this choice, but it creates confusing problems quickly. MacOS has a very different windowing and eventing system to Windows and has different rules. Also DAWs have historically presented the window slightly differently.
-
 ## Events and Threads
 All of the popular plugin standards today expect the host DAW to have complete control over the application, including its threads. Generally, a DAW will have a thread (or multiple) reserved for each running plugin and send calls over FFI when an event is ready to be dealt with (such as a window closing or an audio buffer ready to be processed), but it will expect that function to give back control to the host DAW.
 
