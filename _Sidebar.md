@@ -3,7 +3,7 @@
   - [AudioUnit](AudioUnit)
 - Project Goals and Progress
   - GUI
-     - [General information about how VST2 GUIs work](VST2-Guis)
+     - [How VST2 GUIs work](VST2-Guis)
      - [Development Progress](Rust-Audio-GUI-Development-Progress)
 - [Resources](Resources)
 - Tutorials

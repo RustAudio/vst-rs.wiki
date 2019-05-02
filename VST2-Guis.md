@@ -16,3 +16,11 @@ This method gets messy very quickly. It would have been much wiser to have the p
 
  - The size of the editor window that the DAW creates for you is determined based on your `Editor::size()` function.
  - `Editor::position()` is usually ignored; most plugins usually just return `(0, 0)`.
+
+## Events and Threads
+
+VST2 (and all of the currently popular plugin standards) expects the DAW (host) to have complete control over the application, including its threads. Generally, a DAW will have a thread (or multiple) reserved for each running plugin and send calls over FFI when an event is ready to be dealt with (such as a window closing or an audio buffer ready to be processed), but it will expect that function to give back control to the host DAW.
+
+This is incompatible with *most* of the GUI crates in the Rust ecosystem, since they assume that you want your own event loop and event processing thread -- the crate will usually create a processing thread for you, locked by your application, and never returned.
+
+The current major Rust libraries (like `conrod`, `imgui`, `winit`, etc.) all make this assumption, and are therefore not good choices for VST2 GUI development -- unless you want to *majorly* hack away some core assumptions of those crates and maintain the result yourself. The `rust-dsp` group have even attempted to create a fork of `winit` that supports some of these features, but the rapidly changing `winit` library underneath alongside platform complexities warranted exploring [our own unique solution](https://github.com/rust-dsp/rtb-rs).

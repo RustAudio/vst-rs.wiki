@@ -2,13 +2,6 @@ The goal of this project is to deliver several libraries which cater to GUI deve
 
 There are various approaches and they all have pros and cons. The aim of this document is to summarise them and bring newcomers up to speed with the state of development to encourage them to contribute.
 
-## Events and Threads
-All of the popular plugin standards today expect the host DAW to have complete control over the application, including its threads. Generally, a DAW will have a thread (or multiple) reserved for each running plugin and send calls over FFI when an event is ready to be dealt with (such as a window closing or an audio buffer ready to be processed), but it will expect that function to give back control to the host DAW.
-
-This causes a large conflict for almost all plugin libraries as they expect you to have your own runloop and event processing thread which is locked by your application and never returned. This includes major rust libraries such as conrod, imgui, winit, etc. This makes them mostly unusable for plugin development and is a key reason (alongside lack of child window support) for the creation of [rtb-rs](https://github.com/rust-dsp/rtb-rs).
-
-The rust-dsp group have attempted to create a fork of winit that supports some of these features, but the rapidly changing winit library underneath alongside platform complexities warranted exploring a unique solution.
-
 ## Troubleshooting when developing plugin UIs.
 Most GUI-related crashes with rust-vst occur because of unsafe operations on pointers that are actually nil pointers. For example, MacOS has an ARC memory model, which Rust does not control. That means, when you destroy an object that holds a nil pointer, it becomes orphaned data.
 
